@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798068797|1466934';
+const CACHE_VERSION = '1798075561|1543372';
 /** @type {string} */
 const CACHE_PREFIX = 'Streaming Simula-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
